@@ -6,78 +6,99 @@
     <link rel="stylesheet" href="../../node_modules/bootstrap-icons/font/bootstrap-icons.css">
     <link rel="stylesheet" href="../../node_modules/bootstrap/dist/css/bootstrap.css">
     <title>Klick Kart</title>
-    <script href="./script.js"></script>
+    <script src="./script.js"></script>
+    <style>
+        *
+        {
+            font-family: 'Trebuchet MS';
+        }
+    </style>
 </head>
-<body style="background-color: rgb(220, 232, 235);">
+<body style="background-color: rgb(232, 232, 242);">
     <header class="text-center text-white p-1 pt-2" style="background-color: rgb(3, 3, 60); line-height: 10px;">
-        <h1 class="fw-bold"><span class="bi-shop">Klick Kart</span></h1>
+        <h1 class="fw-bold pt-3"><span class="bi-shop"> Klick Kart</span></h1>
         <p >Smart Shopping</p>
     </header>
-    <main class="m-3 ms-5 me-5">
+    <main style="margin: 0px 150px ;">
         <!--Electronics Products-->
-        <h2 class="text-center">Electronics Products</h2>
+        <h2 class="text-center pt-3">Electronics Products</h2>
+        
         <section class="d-flex justify-content-between">
-            <div class="bg-white p-3 rounded-3 text-center m-3 shadow shadow-sm" style="width: 35%;">
-                <p class="fw-bold">Laptop</p>
+            
+            <div class="bg-white p-3 pt-4 rounded-3 text-center m-3 shadow shadow-lg" style="width: 35%; line-height: 16px;">
+                <p class="fw-bold fs-5">Laptop</p>
                 <p>Price: ₹50,000</p>
-                <button class="btn btn-primary p-1 ps-3 pe-3" onclick='buyNow("Laptop", 50000)'>Buy Now</button>
+                <button class="btn btn-primary p-1 ps-3 pe-3" onclick="buyNow('Laptop', 50000)">Buy Now</button>
             </div>
-            <div class="bg-white p-3 rounded-3 text-center m-3 shadow shadow-sm" style="width: 35%;">
-                <p class="fw-bold">Headphones</p>
+            
+            <div class="bg-white p-3 pt-4 rounded-3 text-center m-3 shadow shadow-lg" style="width: 35%; line-height: 16px;">
+                <p class="fw-bold fs-5">Headphones</p>
                 <p>Price: ₹2,000</p>
-                <button class="btn btn-primary p-1 ps-3 pe-3">Buy Now</button>
+                <button class="btn btn-primary p-1 ps-3 pe-3" onclick="buyNow('Headphones', 50000)">Buy Now</button>
             </div>
-            <div class="bg-white p-3 rounded-3 text-center m-3 shadow shadow-sm" style="width: 35%;">
-                <p class="fw-bold">Bluetooth Speaker</p>
+            
+            <div class="bg-white p-3 pt-4 rounded-3 text-center m-3 shadow shadow-lg" style="width: 35%; line-height: 16px;">
+                <p class="fw-bold fs-5">Bluetooth Speaker</p>
                 <p>Price: ₹1,500</p>
-                <button class="btn btn-primary p-1 ps-3 pe-3">Buy Now</button>
+                <button class="btn btn-primary p-1 ps-3 pe-3" onclick="buyNow('Bluetooth Speaker', 50000)">Buy Now</button>
             </div>
         </section>
 
         <!--Fashion Products-->
-        <h2 class="text-center">Fashion Products</h2>
+        <h2 class="text-center pt-3">Fashion Products</h2>
         <section class="d-flex justify-content-between">
-            <div class="bg-white p-3 rounded-3 text-center m-3 shadow shadow-sm" style="width: 35%;">
-                <p class="fw-bold">T-Shirt</p>
+            
+            <div class="bg-white p-3 pt-4 rounded-3 text-center m-3 shadow shadow-lg" style="width: 35%; line-height: 16px;">
+                <p class="fw-bold fs-5">T-Shirt</p>
                 <p>Price: ₹500</p>
-                <button class="btn btn-primary p-1 ps-3 pe-3">Buy Now</button>
+                <button class="btn btn-primary p-1 ps-3 pe-3" onclick="buyNow('T-Shirt', 50000)">Buy Now</button>
             </div>
-            <div class="bg-white p-3 rounded-3 text-center m-3 shadow shadow-sm" style="width: 35%;">
-                <p class="fw-bold">Jeans</p>
+            
+            <div class="bg-white p-3 pt-4 rounded-3 text-center m-3 shadow shadow-lg" style="width: 35%; line-height: 16px;">
+                <p class="fw-bold fs-5">Jeans</p>
                 <p>Price: ₹1,200</p>
-                <button class="btn btn-primary p-1 ps-3 pe-3">Buy Now</button>
+                <button class="btn btn-primary p-1 ps-3 pe-3" onclick="buyNow('Jeans', 50000)">Buy Now</button>
             </div>
-            <div class="bg-white p-3 rounded-3 text-center m-3 shadow shadow-sm" style="width: 35%;">
-                <p class="fw-bold">shoes</p>
+            
+            <div class="bg-white p-3 pt-4 rounded-3 text-center m-3 shadow shadow-lg" style="width: 35%; line-height: 16px;">
+                <p class="fw-bold fs-5">Shoes</p>
                 <p>Price: ₹2,000</p>
-                <button class="btn btn-primary p-1 ps-3 pe-3">Buy Now</button>
+                <button class="btn btn-primary p-1 ps-3 pe-3" onclick="buyNow('shoes', 50000)">Buy Now</button>
             </div>
         </section>
         <!--Home Products-->
-        <h2 class="text-center">Home Products</h2>
+        <h2 class="text-center pt-3">Home Products</h2>
+        
         <section class="d-flex justify-content-between">
-            <div class="bg-white p-3 rounded-3 text-center m-3 shadow shadow-sm" style="width: 35%;">
-                <p class="fw-bold">Table Lamp</p>
+        
+            <div class="bg-white p-3 pt-4 rounded-3 text-center m-3 shadow shadow-lg" style="width: 35%; line-height: 16px;">
+                <p class="fw-bold fs-5">Table Lamp</p>
                 <p>Price: ₹800</p>
-                <button class="btn btn-primary p-1 ps-3 pe-3">Buy Now</button>
+                <button class="btn btn-primary p-1 ps-3 pe-3" onclick="buyNow('Table Lamp', 50000)">Buy Now</button>
             </div>
-            <div class="bg-white p-3 rounded-3 text-center m-3 shadow shadow-sm" style="width: 35%;">
-                <p class="fw-bold">Wall Clock</p>
+        
+            <div class="bg-white p-3 pt-4 rounded-3 text-center m-3 shadow shadow-lg" style="width: 35%; line-height: 16px;">
+                <p class="fw-bold fs-5">Wall Clock</p>
                 <p>Price: ₹700</p>
-                <button class="btn btn-primary p-1 ps-3 pe-3">Buy Now</button>
+                <button class="btn btn-primary p-1 ps-3 pe-3" onclick="buyNow('Wall Clock', 50000)">Buy Now</button>
             </div>
-            <div class="bg-white p-3 rounded-3 text-center m-3 shadow shadow-sm" style="width: 35%;">
-                <p class="fw-bold">Desk Organizer</p>
+        
+            <div class="bg-white p-3 pt-4 rounded-3 text-center m-3 shadow shadow-lg" style="width: 35%; line-height: 16px;">
+                <p class="fw-bold fs-5">Desk Organizer</p>
                 <p>Price: ₹400</p>
-                <button class="btn btn-primary p-1 ps-3 pe-3">Buy Now</button>
+                <button class="btn btn-primary p-1 ps-3 pe-3" onclick="buyNow('Desk Organizer ', 50000)">Buy Now</button>
             </div>
+        
         </section>
     </main>
-    <section class="p-2 ps-5 pe-5 d-flex flex-column align-items-center">
-        <h1 class="text-center">Welcome to Klik Kart's Kart <span class="bi-cart-check"></span></h1>
-        <div class="border border-2 border-black rounded-4 w-75 text-center shadow shadow-lg">
-            <p class="fs-1 p-3" id="summary">Here is your Order Summary..........</p>
+    <section class="p-2 ps-2 pe-2 d-flex flex-column align-items-center">
+        
+        <h1 class="text-center pb-3">Welcome to Klik Kart's Kart <span class="bi-cart-check"></span></h1>
+        
+        <div class="border border-2 border-black rounded-4 w-75 ms-5 me-5 mb-5 text-center shadow shadow-lg">
+            <p class="fs-1 p-1 pe-5 ps-5"  id="summary">Here is your Order Summary . . . . .</p>
         </div>
+    
     </section>
 </body>
 </html>
