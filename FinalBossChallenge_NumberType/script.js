@@ -25,7 +25,8 @@ function buyNow(productName, price)
         else
         {
             alert("Order placed successfully!");
-            document.getElementById("summary").innerHTML =
+            document.getElementById("summary").outerHTML =
+            "<div style='line-height: 10px; padding:20px 0px; '>"+
             "<h1> Order Summary"+"<br><br>"+
             "Customer : "+name+"<br><br>"+
             "Product  : "+productName+"<br><br>"+
@@ -33,7 +34,8 @@ function buyNow(productName, price)
             "Quantity : "+quantity+"<br><br>"+
             "<b>Total : "+totalPrice+"</b> <br><br>"+
             "Order Placed Successfully!"+"<br><br>"+
-            "<b>Thank You for Shopping!!!</b>" 
+            "<b>Thank You for Shopping!!!</b>" +
+            "</div>"
             ;
         }
     }
